@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="assets/stylesheet.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero-panel">
+      <div class="logo-banner">
+        <img src="assets/logo.png" alt="Odin logo" class="logo-image">
+        <span class="logo-text">ODIN</span>
+      </div>
+      <p class="photo-credit">Photo by Halie West on Unsplash</p>
+    </section>
+
+    <section class="form-panel">
+      <div class="intro">
+        <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. <strong>Sign up</strong> now to get started.</p>
+        <p><em>You know you want to.</em></p>
+      </div>
+
+      <div class="form-card">
+        <h1>Let’s do this!</h1>
+
+        <form action="#" method="post" class="signup-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="first-name">FIRST NAME</label>
+              <input type="text" id="first-name" name="first-name" required>
+            </div>
+
+            <div class="field">
+              <label for="last-name">LAST NAME</label>
+              <input type="text" id="last-name" name="last-name" required>
+            </div>
+
+            <div class="field">
+              <label for="email">EMAIL</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="field">
+              <label for="phone">PHONE NUMBER</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="field">
+              <label for="password">PASSWORD</label>
+              <input type="password" id="password" name="password" required minlength="6">
+            </div>
+
+            <div class="field">
+              <label for="confirm-password">CONFIRM PASSWORD</label>
+              <input type="password" id="confirm-password" name="confirm-password" required minlength="6">
+            </div>
+          </div>
+
+          <button type="submit" class="create-account-button">Create Account</button>
+        </form>
+
+        <p class="login-link">Already have an account? <a href="#">Log in</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
